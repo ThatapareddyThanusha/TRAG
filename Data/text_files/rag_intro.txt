@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG) combines document retrieval with Large Language Models.
+
+Steps in RAG:
+1. Load Documents
+2. Split Documents
+3. Create Embeddings
+4. Store in Vector Database
+5. Retrieve Relevant Chunks
+6. Generate Answer

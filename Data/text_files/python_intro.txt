@@ -1,0 +1,10 @@
+Python is a high-level programming language created by Guido van Rossum.
+
+Python is widely used for:
+- Web Development
+- Data Science
+- Machine Learning
+- Artificial Intelligence
+- Automation
+
+Python is easy to learn because of its simple syntax.
